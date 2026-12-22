@@ -1,0 +1,8 @@
+{
+  "name": "inkwell-desktop",
+  "version": "1.4.0",
+  "description": "笔墨 Bimo · AI 写作台（桌面版）",
+  "main": "main.js",
+  "author": "Bimo",
+  "license": "MIT"
+}

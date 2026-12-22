@@ -1,0 +1,22 @@
+# 依赖与构建产物
+node_modules/
+dist/
+out/
+build/
+*.exe
+*.dll
+*.asar
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地数据 / 备份 / 密钥（永远不要提交）
+.env
+.env.*
+*.local
+backup*.json
+settings.json
+*.pem
